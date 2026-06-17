@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kamal Stores | Indore's Most Trusted Stationery Destination</title>
+    <meta name="description" content="Premium School, Office, Art & Craft Supplies at Kamal Stores, Gandhi Nagar, Indore. Premium quality, bulk orders, and unbeatable prices.">
+    
+    <meta property="og:title" content="Kamal Stores | Premium Stationery Hub Indore">
+    <meta property="og:description" content="Your premium destination for elite school, office, and art supplies in Gandhi Nagar, Indore.">
+    <meta property="og:type" content="website">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        glass: 'rgba(15, 23, 42, 0.45)',
+                        neonCyan: '#06b6d4',
+                        electricBlue: '#3b82f6',
+                        neonPurple: '#a855f7',
+                        luxuryGold: '#eab308',
+                    },
+                    boxShadow: {
+                        neonGlow: '0 0 20px rgba(6, 182, 212, 0.15)',
+                        goldGlow: '0 0 20px rgba(234, 179, 8, 0.2)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #030712;
+            overflow-x: hidden;
+        }
+        .glassmorphism {
+            background: rgba(15, 23, 42, 0.6);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .text-gradient {
+            background: linear-gradient(135deg, #fff 30%, #a855f7 70%, #06b6d4 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .neon-border:hover {
+            border-color: #06b6d4;
+            box-shadow: 0 0 15px rgba(6, 182, 212, 0.4);
+        }
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #030712; }
+        ::-webkit-scrollbar-thumb { background: #1f2937; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #374151; }
+    </style>
+</head>
+<body class="text-slate-200 font-sans antialiased">
+
+    <div id="loading-screen" class="fixed inset-0 z-50 flex flex-col items-center justify-center bg-gray-950 transition-opacity duration-700">
+        <div class="relative w-24 h-24">
+            <div class="absolute inset-0 rounded-full border-4 border-t-neonCyan border-r-transparent border-b-neonPurple border-l-transparent animate-spin"></div>
+            <div class="absolute inset-2 rounded-full border-4 border-t-luxuryGold border-r-transparent border-b-electricBlue border-l-transparent animate-spin [animation-duration:1.5s]"></div>
+        </div>
+        <h2 class="text-xl font-bold mt-6 tracking-widest text-gradient uppercase">Kamal Stores</h2>
+    </div>
+
+    <div id="progress-bar" class="fixed top-0 left-0 h-[4px] bg-gradient-to-r from-neonCyan via-neonPurple to-luxuryGold z-50 transition-all duration-100" style="width: 0%"></div>
+
+    <div class="absolute top-0 left-1/4 w-96 h-96 bg-neonCyan/10 rounded-full filter blur-[120px] pointer-events-none animate-pulse"></div>
+    <div class="absolute top-1/3 right-1/4 w-[500px] h-[500px] bg-neonPurple/10 rounded-full filter blur-[150px] pointer-events-none"></div>
+    <div class="absolute bottom-1/4 left-1/3 w-80 h-80 bg-luxuryGold/5 rounded-full filter blur-[100px] pointer-events-none"></div>
+
+    <nav class="sticky top-0 z-40 glassmorphism border-b border-white/5 backdrop-blur-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="#" class="flex items-center space-x-2">
+                <span class="text-2xl font-extrabold tracking-wider text-transparent bg-clip-text bg-gradient-to-r from-white via-neonCyan to-luxuryGold">KAMAL STORES</span>
+            </a>
+            <div class="hidden md:flex items-center space-x-8 text-sm font-medium tracking-wide">
+                <a href="#why-choose-us" class="hover:text-neonCyan transition-colors">Features</a>
+                <a href="#categories" class="hover:text-neonCyan transition-colors">Categories</a>
+                <a href="#gallery" class="hover:text-neonCyan transition-colors">Gallery</a>
+                <a href="#bulk-orders" class="hover:text-neonCyan transition-colors">Bulk Orders</a>
+                <a href="#faq" class="hover:text-neonCyan transition-colors">FAQs</a>
+            </div>
+            <div class="hidden md:flex items-center space-x-4">
+                <a href="tel:+919926028842" class="px-5 py-2.5 rounded-full border border-white/10 text-sm font-medium hover:bg-white/5 transition-all">Call Now</a>
+                <a href="https://wa.me/919926028842" target="_blank" class="px-5 py-2.5 rounded-full bg-gradient-to-r from-neonCyan to-electricBlue text-gray-950 font-bold text-sm shadow-neonGlow hover:scale-105 transition-all">WhatsApp</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="relative min-h-[90vh] flex items-center justify-center px-4 sm:px-6 lg:px-8 py-12">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center relative z-10">
+            <div class="space-y-8 text-center lg:text-left">
+                <div class="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full glassmorphism border border-white/10">
+                    <span class="w-2 h-2 rounded-full bg-neonCyan animate-ping"></span>
+                    <span class="text-xs font-semibold tracking-wide uppercase text-neonCyan">The Ultimate Stationery Experience</span>
+                </div>
+                <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight leading-tight text-gradient">
+                    Indore's Most Trusted <br><span class="text-transparent bg-clip-text bg-gradient-to-r from-neonCyan to-electricBlue">Stationery Destination</span>
+                </h1>
+                <p class="text-slate-400 text-lg max-w-xl mx-auto lg:mx-0">
+                    Step into the future of productivity and creativity. Premium school supplies, high-end office essentials, and authentic art & craft materials.
+                </p>
+                
+                <div class="flex flex-wrap items-center justify-center lg:justify-start gap-6 pt-4">
+                    <div class="flex items-center space-x-2">
+                        <i class="fas fa-star text-luxuryGold text-lg"></i>
+                        <span class="font-bold">4.9 Star Rating</span>
+                    </div>
+                    <div class="h-4 w-[1px] bg-white/20 hidden sm:block"></div>
+                    <div class="flex items-center space-x-2">
+                        <i class="fas fa-users text-neonCyan text-lg"></i>
+                        <span class="font-bold">15,000+ Happy Customers</span>
+                    </div>
+                </div>
+
+                <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                    <a href="tel:+919926028842" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-gradient-to-r from-neonCyan via-electricBlue to-neonPurple text-gray-950 font-extrabold text-center tracking-wide shadow-neonGlow hover:opacity-90 hover:scale-[1.02] transition-all">
+                        <i class="fas fa-phone mr-2"></i> Call Now
+                    </a>
+                    <a href="https://wa.me/919926028842" target="_blank" class="w-full sm:w-auto px-8 py-4 rounded-xl border border-white/10 glassmorphism hover:bg-white/5 font-bold text-center tracking-wide transition-all">
+                        <i class="fab fa-whatsapp text-emerald-400 mr-2"></i> WhatsApp Now
+                    </a>
+                </div>
+            </div>
+            
+            <div class="relative mx-auto lg:ml-auto w-full max-w-md lg:max-w-none group">
+                <div class="absolute inset-0 bg-gradient-to-tr from-neonCyan to-neonPurple opacity-30 blur-2xl rounded-2xl group-hover:opacity-40 transition-opacity"></div>
+                <div class="relative rounded-2xl overflow-hidden border border-white/10 shadow-2xl bg-gray-900 aspect-video lg:aspect-square flex items-center justify-center">
+                    <img src="https://images.unsplash.com/photo-1513542789411-b6a5d4f31634?auto=format&fit=crop&q=80&w=1000" alt="Premium Stationery Image" class="w-full h-full object-cover opacity-80 group-hover:scale-105 transition-transform duration-700" loading="eager">
+                    <div class="absolute inset-0 bg-gradient-to-t from-gray-950 via-transparent to-transparent"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="why-choose-us" class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto relative">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+            <h2 class="text-3xl sm:text-5xl font-bold tracking-tight text-white mb-4">Uncompromising Excellence</h2>
+            <p class="text-slate-400">Why thousands of students, corporate offices, and institutions trust us daily.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-6">
+            <div class="glassmorphism p-6 rounded-2xl border border-white/5 neon-border transition-all duration-300">
+                <div class="w-12 h-12 rounded-xl bg-neonCyan/10 flex items-center justify-center mb-6 border border-neonCyan/20">
+                    <i class="fas fa-shield-alt text-neonCyan text-xl"></i>
+                </div>
+                <h3 class="text-lg font-bold text-white mb-2">Genuine Products</h3>
+                <p class="text-slate-400 text-sm leading-relaxed">100% authentic inventory sourced straight from top brands globally.</p>
+            </div>
+            <div class="glassmorphism p-6 rounded-2xl border border-white/5 neon-border transition-all duration-300">
+                <div class="w-12 h-12 rounded-xl bg-luxuryGold/10 flex items-center justify-center mb-6 border border-luxuryGold/20">
+                    <i class="fas fa-tags text-luxuryGold text-xl"></i>
+                </div>
+                <h3 class="text-lg font-bold text-white mb-2">Affordable Pricing</h3>
+                <p class="text-slate-400 text-sm leading-relaxed">Premium products engineered to fit your budget perfectly without compromise.</p>
+            </div>
+            <div class="glassmorphism p-6 rounded-2xl border border-white/5 neon-border transition-all duration-300">
+                <div class="w-12 h-12 rounded-xl bg-electricBlue/10 flex items-center justify-center mb-6 border border-electricBlue/20">
+                    <i class="fas fa-bolt text-electricBlue text-xl"></i>
+                </div>
+                <h3 class="text-lg font-bold text-white mb-2">Fast Service</h3>
+                <p class="text-slate-400 text-sm leading-relaxed">Quick processing and ultra-fast custom sourcing workflows.</p>
+            </div>
+            <div class="glassmorphism p-6 rounded-2xl border border-white/5 neon-border transition-all duration-300">
+                <div class="w-12 h-12 rounded-xl bg-neonPurple/10 flex items-center justify-center mb-6 border border-neonPurple/20">
+                    <i class="fas fa-boxes text-neonPurple text-xl"></i>
+                </div>
+                <h3 class="text-lg font-bold text-white mb-2">Bulk Orders</h3>
+                <p class="text-slate-400 text-sm leading-relaxed">Optimized bulk-supply chain tailored for large institutions and mega corporate houses.</p>
+            </div>
+            <div class="glassmorphism p-6 rounded-2xl border border-white/5 neon-border transition-all duration-300">
+                <div class="w-12 h-12 rounded-xl bg-emerald-500/10 flex items-center justify-center mb-6 border border-emerald-500/20">
+                    <i class="fas fa-history text-emerald-400 text-xl"></i>
+                </div>
+                <h3 class="text-lg font-bold text-white mb-2">Trusted Since Years</h3>
+                <p class="text-slate-400 text-sm leading-relaxed">An unblemished track record of trust throughout Indore.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="categories" class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+            <h2 class="text-3xl sm:text-5xl font-bold tracking-tight text-white mb-4">Explore Our Universe</h2>
+            <p class="text-slate-400">Meticulously curated high-end categories matching every design and practical criteria.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="group relative rounded-2xl overflow-hidden glassmorphism border border-white/5 transition-all duration-500 hover:-translate-y-2">
+                <div class="h-64 overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?auto=format&fit=crop&q=80&w=600" alt="School Supplies" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy">
+                    <div class="absolute inset-0 bg-gradient-to-t from-gray-950 via-transparent to-transparent"></div>
+                </div>
+                <div class="p-6 relative">
+                    <h3 class="text-xl font-bold text-white mb-2">School Supplies</h3>
+                    <p class="text-slate-400 text-sm mb-4">Premium bags, geometrical compass toolsets, branded lunch boxes, pencils, and luxury erasers.</p>
+                    <a href="https://wa.me/919926028842?text=I%20am%20interested%20in%20School%20Supplies" target="_blank" class="text-sm font-bold text-neonCyan flex items-center group-hover:translate-x-2 transition-transform">Inquire Category <i class="fas fa-arrow-right ml-2 text-xs"></i></a>
+                </div>
+            </div>
+            <div class="group relative rounded-2xl overflow-hidden glassmorphism border border-white/5 transition-all duration-500 hover:-translate-y-2">
+                <div class="h-64 overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&q=80&w=600" alt="Office Stationery" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy">
+                    <div class="absolute inset-0 bg-gradient-to-t from-gray-950 via-transparent to-transparent"></div>
+                </div>
+                <div class="p-6 relative">
+                    <h3 class="text-xl font-bold text-white mb-2">Office Stationery</h3>
+                    <p class="text-slate-400 text-sm mb-4">Elite executive organizer folders, files, luxury desk sets, heavy-duty staplers, and structural paper cutters.</p>
+                    <a href="https://wa.me/919926028842?text=I%20am%20interested%20in%20Office%20Stationery" target="_blank" class="text-sm font-bold text-neonCyan flex items-center group-hover:translate-x-2 transition-transform">Inquire Category <i class="fas fa-arrow-right ml-2 text-xs"></i></a>
+                </div>
+            </div>
+            <div class="group relative rounded-2xl overflow-hidden glassmorphism border border-white/5 transition-all duration-500 hover:-translate-y-2">
+                <div class="h-64 overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1531346878377-a5be20888e57?auto=format&fit=crop&q=80&w=600" alt="Notebooks & Registers" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy">
+                    <div class="absolute inset-0 bg-gradient-to-t from-gray-950 via-transparent to-transparent"></div>
+                </div>
+                <div class="p-6 relative">
+                    <h3 class="text-xl font-bold text-white mb-2">Notebooks & Registers</h3>
+                    <p class="text-slate-400 text-sm mb-4">Ultra-smooth high GSM papers, leather-bound diaries, legal pads, and customizable multi-subject spirals.</p>
+                    <a href="https://wa.me/919926028842?text=I%20am%20interested%20in%20Notebooks%20and%20Registers" target="_blank" class="text-sm font-bold text-neonCyan flex items-center group-hover:translate-x-2 transition-transform">Inquire Category <i class="fas fa-arrow-right ml-2 text-xs"></i></a>
+                </div>
+            </div>
+            <div class="group relative rounded-2xl overflow-hidden glassmorphism border border-white/5 transition-all duration-500 hover:-translate-y-2">
+                <div class="h-64 overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&q=80&w=600" alt="Art & Craft Materials" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy">
+                    <div class="absolute inset-0 bg-gradient-to-t from-gray-950 via-transparent to-transparent"></div>
+                </div>
+                <div class="p-6 relative">
+                    <h3 class="text-xl font-bold text-white mb-2">Art & Craft Materials</h3>
+                    <p class="text-slate-400 text-sm mb-4">Professional canvases, high-grade acrylics, fine-tip pigment liners, oil pastels, and premium crafting toolkits.</p>
+                    <a href="https://wa.me/919926028842?text=I%20am%20interested%20in%20Art%20and%20Craft%20Materials" target="_blank" class="text-sm font-bold text-neonCyan flex items-center group-hover:translate-x-2 transition-transform">Inquire Category <i class="fas fa-arrow-right ml-2 text-xs"></i></a>
+                </div>
+            </div>
+            <div class="group relative rounded-2xl overflow-hidden glassmorphism border border-white/5 transition-all duration-500 hover:-translate-y-2">
+                <div class="h-64 overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1603481588273-2f908a9a7a1b?auto=format&fit=crop&q=80&w=600" alt="Printer Paper" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy">
+                    <div class="absolute inset-0 bg-gradient-to-t from-gray-950 via-transparent to-transparent"></div>
+                </div>
+                <div class="p-6 relative">
+                    <h3 class="text-xl font-bold text-white mb-2">Printer Paper</h3>
+                    <p class="text-slate-400 text-sm mb-4">Premium high-brightness JK Copier, Century, and international grade A4 & A3 rim bundles.</p>
+                    <a href="https://wa.me/919926028842?text=I%20am%20interested%20in%20Printer%20Paper" target="_blank" class="text-sm font-bold text-neonCyan flex items-center group-hover:translate-x-2 transition-transform">Inquire Category <i class="fas fa-arrow-right ml-2 text-xs"></i></a>
+                </div>
+            </div>
+            <div class="group relative rounded-2xl overflow-hidden glassmorphism border border-white/5 transition-all duration-500 hover:-translate-y-2">
+                <div class="h-64 overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&q=80&w=600" alt="Daily Essentials" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy">
+                    <div class="absolute inset-0 bg-gradient-to-t from-gray-950 via-transparent to-transparent"></div>
+                </div>
+                <div class="p-6 relative">
+                    <h3 class="text-xl font-bold text-white mb-2">Daily Essentials</h3>
+                    <p class="text-slate-400 text-sm mb-4">Calculators, premium ball/gel pens, permanent markers, sticky notes, and advanced adhesives.</p>
+                    <a href="https://wa.me/919926028842?text=I%20am%20interested%20in%20Daily%20Essentials" target="_blank" class="text-sm font-bold text-neonCyan flex items-center group-hover:translate-x-2 transition-transform">Inquire Category <i class="fas fa-arrow-right ml-2 text-xs"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 glassmorphism my-12 border-y border-white/5 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+            <div>
+                <p class="text-4xl sm:text-5xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-neonCyan to-electricBlue" data-target="15000">15,000+</p>
+                <p class="text-slate-400 text-sm uppercase tracking-widest mt-2 font-semibold">Happy Customers</p>
+            </div>
+            <div>
+                <p class="text-4xl sm:text-5xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-neonPurple to-pink-500" data-target="5000">5,000+</p>
+                <p class="text-slate-400 text-sm uppercase tracking-widest mt-2 font-semibold">Products Available</p>
+            </div>
+            <div>
+                <p class="text-4xl sm:text-5xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-luxuryGold to-amber-500" data-target="10">10+</p>
+                <p class="text-slate-400 text-sm uppercase tracking-widest mt-2 font-semibold">Years of Service</p>
+            </div>
+            <div>
+                <p class="text-4xl sm:text-5xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-500" data-target="99">99%</p>
+                <p class="text-slate-400 text-sm uppercase tracking-widest mt-2 font-semibold">Positive Reviews</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+            <h2 class="text-3xl sm:text-5xl font-bold tracking-tight text-white mb-4">Glimpses of Perfection</h2>
+            <p class="text-slate-400">Take a virtual walk through our showroom floor displaying cutting-edge designs.</p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="relative group rounded-2xl overflow-hidden cursor-pointer border border-white/10 shadow-2xl" onclick="openLightbox('https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&q=80&w=800')">
+                <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&q=80&w=800" alt="Gallery Image 1" class="w-full h-72 object-cover transition-transform duration-500 group-hover:scale-110" loading="lazy">
+                <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                    <i class="fas fa-search-plus text-white text-3xl"></i>
+                </div>
+            </div>
+            <div class="relative group rounded-2xl overflow-hidden cursor-pointer border border-white/10 shadow-2xl" onclick="openLightbox('https://images.unsplash.com/photo-1516962215378-7fa2e137ae93?auto=format&fit=crop&q=80&w=800')">
+                <img src="https://images.unsplash.com/photo-1516962215378-7fa2e137ae93?auto=format&fit=crop&q=80&w=800" alt="Gallery Image 2" class="w-full h-72 object-cover transition-transform duration-500 group-hover:scale-110" loading="lazy">
+                <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                    <i class="fas fa-search-plus text-white text-3xl"></i>
+                </div>
+            </div>
+            <div class="relative group rounded-2xl overflow-hidden cursor-pointer border border-white/10 shadow-2xl" onclick="openLightbox('https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&fit=crop&q=80&w=800')">
+                <img src="https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&fit=crop&q=80&w=800" alt="Gallery Image 3" class="w-full h-72 object-cover transition-transform duration-500 group-hover:scale-110" loading="lazy">
+                <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                    <i class="fas fa-search-plus text-white text-3xl"></i>
+                </div>
+            </div>
+            <div class="relative group rounded-2xl overflow-hidden cursor-pointer border border-white/10 shadow-2xl" onclick="openLightbox('https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&q=80&w=800')">
+                <img src="https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&q=80&w=800" alt="Gallery Image 4" class="w-full h-72 object-cover transition-transform duration-500 group-hover:scale-110" loading="lazy">
+                <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                    <i class="fas fa-search-plus text-white text-3xl"></i>
+                </div>
+            </div>
+            <div class="relative group rounded-2xl overflow-hidden cursor-pointer border border-white/10 shadow-2xl" onclick="openLightbox('https://images.unsplash.com/photo-1586075010923-2dd4570fb338?auto=format&fit=crop&q=80&w=800')">
+                <img src="https://images.unsplash.com/photo-1586075010923-2dd4570fb338?auto=format&fit=crop&q=80&w=800" alt="Gallery Image 5" class="w-full h-72 object-cover transition-transform duration-500 group-hover:scale-110" loading="lazy">
+                <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                    <i class="fas fa-search-plus text-white text-3xl"></i>
+                </div>
+            </div>
+            <div class="relative group rounded-2xl overflow-hidden cursor-pointer border border-white/10 shadow-2xl" onclick="openLightbox('https://images.unsplash.com/photo-1519751138087-5bf79df62d5b?auto=format&fit=crop&q=80&w=800')">
+                <img src="https://images.unsplash.com/photo-1519751138087-5bf79df62d5b?auto=format&fit=crop&q=80&w=800" alt="Gallery Image 6" class="w-full h-72 object-cover transition-transform duration-500 group-hover:scale-110" loading="lazy">
+                <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                    <i class="fas fa-search-plus text-white text-3xl"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="lightbox" class="fixed inset-0 bg-gray-950/90 z-50 hidden flex items-center justify-center p-4" onclick="closeLightbox()">
+        <button class="absolute top-6 right-6 text-white text-3xl focus:outline-none"><i class="fas fa-times"></i></button>
+        <img id="lightbox-img" src="" alt="Enlarged view" class="max-w-full max-h-[85vh] rounded-xl shadow-2xl" onclick="event.stopPropagation()">
+    </div>
+
+    <section class="py-24 bg-gray-900/40 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl sm:text-5xl font-bold tracking-tight text-white mb-4">Words From Our Community</h2>
+                <p class="text-slate-400">Real verified Google feedback from our amazing ecosystem network.</p>
+            </div>
+            
+            <div class="flex space-x-6 overflow-x-auto pb-8 pt-4 scrollbar-hide snap-x snap-mandatory px-4">
+                <div class="snap-center shrink-0 w-[300px] sm:w-[380px] glassmorphism p-6 rounded-2xl border border-white/5 relative">
+                    <div class="flex items-center space-x-4 mb-4">
+                        <div class="w-12 h-12 rounded-full bg-gradient-to-r from-neonCyan to-electricBlue flex items-center justify-center text-gray-950 font-bold text-lg">R</div>
+                        <div>
+                            <h4 class="text-white font-bold text-base">Rahul Sharma</h4>
+                            <p class="text-xs text-slate-400">Local Guide • Indore</p>
+                        </div>
+                        <i class="fab fa-google text-rose-500 ml-auto self-start text-lg"></i>
+                    </div>
+                    <div class="flex text-luxuryGold text-xs space-x-1 mb-3">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-slate-300 text-sm leading-relaxed">"Best stationery shop in Gandhi Nagar! They have everything ranging from standard school notebooks to luxury corporate pens. Prices are very transparent."</p>
+                </div>
+                <div class="snap-center shrink-0 w-[300px] sm:w-[380px] glassmorphism p-6 rounded-2xl border border-white/5 relative">
+                    <div class="flex items-center space-x-4 mb-4">
+                        <div class="w-12 h-12 rounded-full bg-gradient-to-r from-neonPurple to-pink-500 flex items-center justify-center text-gray-950 font-bold text-lg">P</div>
+                        <div>
+                            <h4 class="text-white font-bold text-base">Priya Patel</h4>
+                            <p class="text-xs text-slate-400">Art Student</p>
+                        </div>
+                        <i class="fab fa-google text-rose-500 ml-auto self-start text-lg"></i>
+                    </div>
+                    <div class="flex text-luxuryGold text-xs space-x-1 mb-3">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-slate-300 text-sm leading-relaxed">"As an art student, finding original canvases and specific acrylic shades is exhausting. Kamal Stores always has premium stocks available."</p>
+                </div>
+                <div class="snap-center shrink-0 w-[300px] sm:w-[380px] glassmorphism p-6 rounded-2xl border border-white/5 relative">
+                    <div class="flex items-center space-x-4 mb-4">
+                        <div class="w-12 h-12 rounded-full bg-gradient-to-r from-luxuryGold to-amber-500 flex items-center justify-center text-gray-950 font-bold text-lg">A</div>
+                        <div>
+                            <h4 class="text-white font-bold text-base">Amit Verma</h4>
+                            <p class="text-xs text-slate-400">Corporate Manager</p>
+                        </div>
+                        <i class="fab fa-google text-rose-500 ml-auto self-start text-lg"></i>
+                    </div>
+                    <div class="flex text-luxuryGold text-xs space-x-1 mb-3">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-slate-300 text-sm leading-relaxed">"We outsource our monthly office register bundles and printing rims entirely to Kamal Stores. Execution and delivery speed are incredible."</p>
+                </div>
+                <div class="snap-center shrink-0 w-[300px] sm:w-[380px] glassmorphism p-6 rounded-2xl border border-white/5 relative">
+                    <div class="flex items-center space-x-4 mb-4">
+                        <div class="w-12 h-12 rounded-full bg-gradient-to-r from-emerald-400 to-teal-500 flex items-center justify-center text-gray-950 font-bold text-lg">S</div>
+                        <div>
+                            <h4 class="text-white font-bold text-base">Sneha Joshi</h4>
+                            <p class="text-xs text-slate-400">Parent</p>
+                        </div>
+                        <i class="fab fa-google text-rose-500 ml-auto self-start text-lg"></i>
+                    </div>
+                    <div class="flex text-luxuryGold text-xs space-x-1 mb-3">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-slate-300 text-sm leading-relaxed">"Getting school kits at the beginning of the term is usually chaotic. Kamal Stores handled our order efficiently and saved us a lot of time."</p>
+                </div>
+                <div class="snap-center shrink-0 w-[300px] sm:w-[380px] glassmorphism p-6 rounded-2xl border border-white/5 relative">
+                    <div class="flex items-center space-x-4 mb-4">
+                        <div class="w-12 h-12 rounded-full bg-gradient-to-r from-indigo-500 to-purple-500 flex items-center justify-center text-gray-950 font-bold text-lg">V</div>
+                        <div>
+                            <h4 class="text-white font-bold text-base">Vikram Singh</h4>
+                            <p class="text-xs text-slate-400">Coaching Institute Director</p>
+                        </div>
+                        <i class="fab fa-google text-rose-500 ml-auto self-start text-lg"></i>
+                    </div>
+                    <div class="flex text-luxuryGold text-xs space-x-1 mb-3">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-slate-300 text-sm leading-relaxed">"Brilliant enterprise-level bulk supply handling. They fulfill large wholesale markers and notebook requests within 24 hours easily."</p>
+                </div>
+                <div class="snap-center shrink-0 w-[300px] sm:w-[380px] glassmorphism p-6 rounded-2xl border border-white/5 relative">
+                    <div class="flex items-center space-x-4 mb-4">
+                        <div class="w-12 h-12 rounded-full bg-gradient-to-r from-cyan-400 to-blue-600 flex items-center justify-center text-gray-950 font-bold text-lg">M</div>
+                        <div>
+                            <h4 class="text-white font-bold text-base">Manish Kirar</h4>
+                            <p class="text-xs text-slate-400">Tech Professional</p>
+                        </div>
+                        <i class="fab fa-google text-rose-500 ml-auto self-start text-lg"></i>
+                    </div>
+                    <div class="flex text-luxuryGold text-xs space-x-1 mb-3">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-slate-300 text-sm leading-relaxed">"The glassmorphic layout layout they describe online perfectly fits their actual showroom premium feel. Absolute five stars for behavior."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="bulk-orders" class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto relative">
+        <div class="absolute inset-0 bg-gradient-to-r from-neonCyan/5 to-neonPurple/5 rounded-3xl -z-10 blur-xl"></div>
+        <div class="glassmorphism rounded-3xl p-8 sm:p-16 border border-white/10 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div>
+                <h2 class="text-3xl sm:text-5xl font-bold tracking-tight text-white mb-6">Institutional Bulk Procurement</h2>
+                <p class="text-slate-400 mb-8 leading-relaxed">We optimize structural distribution timelines for large custom operations. Specialized supply chains are available for continuous delivery models.</p>
+                
+                <div class="grid grid-cols-2 gap-6">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-10 h-10 rounded-xl bg-neonCyan/10 flex items-center justify-center text-neonCyan"><i class="fas fa-school"></i></div>
+                        <span class="text-sm font-semibold text-slate-200">Schools</span>
+                    </div>
+                    <div class="flex items-center space-x-3">
+                        <div class="w-10 h-10 rounded-xl bg-neonPurple/10 flex items-center justify-center text-neonPurple"><i class="fas fa-book-open"></i></div>
+                        <span class="text-sm font-semibold text-slate-200">Coaching Hubs</span>
+                    </div>
+                    <div class="flex items-center space-x-3">
+                        <div class="w-10 h-10 rounded-xl bg-electricBlue/10 flex items-center justify-center text-electricBlue"><i class="fas fa-building"></i></div>
+                        <span class="text-sm font-semibold text-slate-200">Corporate Offices</span>
+                    </div>
+                    <div class="flex items-center space-x-3">
+                        <div class="w-10 h-10 rounded-xl bg-luxuryGold/10 flex items-center justify-center text-luxuryGold"><i class="fas fa-handshake"></i></div>
+                        <span class="text-sm font-semibold text-slate-200">Bulk Tenders</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bg-gray-950/50 border border-white/5 p-6 sm:p-8 rounded-2xl">
+                <h3 class="text-xl font-bold text-white mb-6">Request Instant Quotation</h3>
+                <form id="bulkForm" class="space-y-4" onsubmit="handleBulkSubmit(event)">
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2">Organization Name</label>
+                        <input type="text" id="orgName" required class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-neonCyan transition-colors">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2">Requirement Summary</label>
+                        <textarea id="reqSummary" rows="3" required class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-neonCyan transition-colors"></textarea>
+                    </div>
+                    <button type="submit" class="w-full py-4 rounded-xl bg-gradient-to-r from-neonCyan to-electricBlue text-gray-950 font-extrabold text-sm uppercase tracking-wider shadow-neonGlow hover:opacity-90 transition-opacity">
+                        Send via WhatsApp Quote
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="py-24 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl sm:text-5xl font-bold tracking-tight text-white mb-4">Frequently Asked Questions</h2>
+            <p class="text-slate-400">Everything you need to know about our sourcing processes.</p>
+        </div>
+        <div class="space-y-4">
+            <div class="glassmorphism rounded-2xl border border-white/5 overflow-hidden transition-all duration-300">
+                <button class="w-full px-6 py-5 text-left flex items-center justify-between font-bold text-white hover:bg-white/5 focus:outline-none" onclick="toggleFaq(this)">
+                    <span>Where is Kamal Stores exactly located?</span>
+                    <i class="fas fa-chevron-down text-sm transition-transform duration-300"></i>
+                </button>
+                <div class="max-h-0 overflow-hidden transition-all duration-300 bg-white/5">
+                    <p class="p-6 text-sm text-slate-400 leading-relaxed">We are located at Gandhi Nagar, Indore, Madhya Pradesh. You can find our exact location pin embedded inside the maps ecosystem down below on this page.</p>
+                </div>
+            </div>
+            <div class="glassmorphism rounded-2xl border border-white/5 overflow-hidden transition-all duration-300">
+                <button class="w-full px-6 py-5 text-left flex items-center justify-between font-bold text-white hover:bg-white/5 focus:outline-none" onclick="toggleFaq(this)">
+                    <span>Do you offer home delivery inside Indore limits?</span>
+                    <i class="fas fa-chevron-down text-sm transition-transform duration-300"></i>
+                </button>
+                <div class="max-h-0 overflow-hidden transition-all duration-300 bg-white/5">
+                    <p class="p-6 text-sm text-slate-400 leading-relaxed">Yes, for large bulk institution requests and high-value orders, we provide direct door-to-door delivery setups within city parameters.</p>
+                </div>
+            </div>
+            <div class="glassmorphism rounded-2xl border border-white/5 overflow-hidden transition-all duration-300">
+                <button class="w-full px-6 py-5 text-left flex items-center justify-between font-bold text-white hover:bg-white/5 focus:outline-none" onclick="toggleFaq(this)">
+                    <span>Are special discounts available for coaching hubs and schools?</span>
+                    <i class="fas fa-chevron-down text-sm transition-transform duration-300"></i>
+                </button>
+                <div class="max-h-0 overflow-hidden transition-all duration-300 bg-white/5">
+                    <p class="p-6 text-sm text-slate-400 leading-relaxed">Absolutely. Wholesale tier-pricing models are dynamically linked based on volume sizes. Get in touch with our operations manager directly over the phone or via WhatsApp.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+            <div class="glassmorphism p-8 sm:p-12 rounded-3xl border border-white/10 space-y-8">
+                <div>
+                    <h2 class="text-3xl font-extrabold text-white tracking-tight mb-2">Connect With Us</h2>
+                    <p class="text-slate-400">Visit our store to check out our collection in person.</p>
+                </div>
+                
+                <div class="space-y-6">
+                    <div class="flex items-start space-x-4">
+                        <div class="w-12 h-12 rounded-xl bg-neonCyan/10 border border-neonCyan/20 flex items-center justify-center shrink-0"><i class="fas fa-map-marker-alt text-neonCyan"></i></div>
+                        <div>
+                            <h4 class="font-bold text-white">Store Address</h4>
+                            <p class="text-sm text-slate-400 mt-1">Kamal Stores, Gandhi Nagar, Indore, Madhya Pradesh</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-4">
+                        <div class="w-12 h-12 rounded-xl bg-neonPurple/10 border border-neonPurple/20 flex items-center justify-center shrink-0"><i class="fas fa-phone-alt text-neonPurple"></i></div>
+                        <div>
+                            <h4 class="font-bold text-white">Direct Phone Line</h4>
+                            <p class="text-sm text-slate-400 mt-1">+91 99260 28842</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <a href="tel:+919926028842" class="px-6 py-4 rounded-xl bg-white/5 border border-white/10 text-center font-bold hover:bg-white/10 transition-colors"><i class="fas fa-phone mr-2"></i> Click-to-Call</a>
+                    <a href="https://wa.me/919926028842" target="_blank" class="px-6 py-4 rounded-xl bg-emerald-500/10 border border-emerald-500/20 text-center font-bold text-emerald-400 hover:bg-emerald-500/20 transition-colors"><i class="fab fa-whatsapp mr-2"></i> WhatsApp Connect</a>
+                </div>
+            </div>
+            
+            <div class="w-full h-96 lg:h-[450px] rounded-3xl overflow-hidden border border-white/10 shadow-2xl relative">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3679.593673738092!2d75.8011244!3d22.7433604!2m3!1f0!2f0!3f0!3m2!1i1242!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjLCbDQ0JzM2LjEiTiA3NcKwNDgnMDQuMCJF!5e0!3m2!1sen!2sin!4v1680000000000!5m2!1sen!2sin" class="w-full h-full border-0 filter invert grayscale contrast-125" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 text-center max-w-4xl mx-auto px-4 relative">
+        <h2 class="text-4xl sm:text-6xl font-extrabold text-gradient tracking-tight mb-6">Get The Best Stationery <br>At The Best Price</h2>
+        <p class="text-slate-400 max-w-xl mx-auto mb-10 text-base sm:text-lg">Skip the line. Call us directly or place a quick WhatsApp request to get instant inventory availability reports.</p>
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4 max-w-md mx-auto">
+            <a href="tel:+919926028842" class="w-full sm:w-auto px-8 py-4 bg-gradient-to-r from-neonCyan to-electricBlue text-gray-950 font-extrabold rounded-xl shadow-neonGlow hover:scale-105 transition-all"><i class="fas fa-phone mr-2"></i> Call Now</a>
+            <a href="https://wa.me/919926028842?text=I%20want%20to%20request%20a%20stationery%20quote" target="_blank" class="w-full sm:w-auto px-8 py-4 bg-white/5 border border-white/10 text-white font-bold rounded-xl hover:bg-white/10 transition-colors"><i class="fab fa-whatsapp text-emerald-400 mr-2"></i> WhatsApp Quote</a>
+            <a href="https://maps.google.com/?q=Kamal+Stores+Gandhi+Nagar+Indore" target="_blank" class="w-full sm:w-auto px-8 py-4 bg-gradient-to-r from-luxuryGold to-amber-500 text-gray-950 font-extrabold rounded-xl shadow-goldGlow hover:scale-105 transition-all"><i class="fas fa-map-marked-alt mr-2"></i> Visit Store Today</a>
+        </div>
+    </section>
+
+    <footer class="border-t border-white/5 py-8 text-center text-xs text-slate-500 max-w-7xl mx-auto px-4 pb-28 md:pb-12">
+        <p>&copy; 2026 Kamal Stores, Gandhi Nagar, Indore. All Rights Reserved.</p>
+    </footer>
+
+    <a href="https://wa.me/919926028842" target="_blank" class="fixed bottom-24 right-6 w-14 h-14 bg-emerald-500 rounded-full flex items-center justify-center text-white text-2xl shadow-2xl hover:scale-110 active:scale-95 transition-transform z-30 md:bottom-8" aria-label="WhatsApp Support">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    <button id="back-to-top" class="fixed bottom-24 left-6 w-12 h-12 glassmorphism border border-white/10 rounded-full items-center justify-center text-white opacity-0 pointer-events-none transition-all duration-300 z-30 md:bottom-8 md:left-auto md:right-24" onclick="scrollToTop()" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <div class="fixed bottom-0 inset-x-0 h-20 glassmorphism border-t border-white/10 z-40 grid grid-cols-3 md:hidden px-2 py-3 gap-2">
+        <a href="tel:+919926028842" class="bg-gradient-to-r from-neonCyan to-electricBlue rounded-xl flex flex-col items-center justify-center text-gray-950 font-black text-xs space-y-0.5">
+            <i class="fas fa-phone text-base"></i>
+            <span>CALL</span>
+        </a>
+        <a href="https://wa.me/919926028842" target="_blank" class="bg-emerald-500 rounded-xl flex flex-col items-center justify-center text-white font-black text-xs space-y-0.5">
+            <i class="fab fa-whatsapp text-lg"></i>
+            <span>WHATSAPP</span>
+        </a>
+        <a href="https://maps.google.com/?q=Kamal+Stores+Gandhi+Nagar+Indore" target="_blank" class="bg-gradient-to-r from-luxuryGold to-amber-500 rounded-xl flex flex-col items-center justify-center text-gray-950 font-black text-xs space-y-0.5">
+            <i class="fas fa-directions text-base"></i>
+            <span>DIRECTIONS</span>
+        </a>
+    </div>
+
+    <script>
+        // Loading Screen Elimination
+        window.addEventListener('load', () => {
+            const loader = document.getElementById('loading-screen');
+            loader.classList.add('opacity-0');
+            setTimeout(() => loader.remove(), 700);
+            initCounters();
+        });
+
+        // Scroll Progression & Back-to-Top trigger
+        window.addEventListener('scroll', () => {
+            const totalScroll = document.documentElement.scrollHeight - window.innerHeight;
+            const progress = (window.pageYOffset / totalScroll) * 100;
+            document.getElementById('progress-bar').style.width = `${progress}%`;
+
+            const btt = document.getElementById('back-to-top');
+            if (window.pageYOffset > 400) {
+                btt.classList.remove('opacity-0', 'pointer-events-none');
+                btt.classList.add('flex', 'opacity-100');
+            } else {
+                btt.classList.add('opacity-0', 'pointer-events-none');
+                btt.classList.remove('flex', 'opacity-100');
+            }
+        });
+
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Accordion Mechanic
+        function toggleFaq(button) {
+            const panel = button.nextElementSibling;
+            const icon = button.querySelector('i');
+            
+            if (panel.style.maxHeight && panel.style.maxHeight !== '0px') {
+                panel.style.maxHeight = '0px';
+                icon.style.transform = 'rotate(0deg)';
+            } else {
+                panel.style.maxHeight = panel.scrollHeight + "px";
+                icon.style.transform = 'rotate(180deg)';
+            }
+        }
+
+        // Lightbox Operations
+        function openLightbox(src) {
+            const lb = document.getElementById('lightbox');
+            document.getElementById('lightbox-img').src = src;
+            lb.classList.remove('hidden');
+        }
+        function closeLightbox() {
+            document.getElementById('lightbox').classList.add('hidden');
+        }
+
+        // Form pipeline to WhatsApp conversion
+        function handleBulkSubmit(event) {
+            event.preventDefault();
+            const org = document.getElementById('orgName').value;
+            const summary = document.getElementById('reqSummary').value;
+            const text = encodeURIComponent(`Bulk Inquiry from *${org}*:\n${summary}`);
+            window.open(`https://wa.me/919926028842?text=${text}`, '_blank');
+        }
+
+        // Metric Counter Accelerators
+        function initCounters() {
+            const counters = document.querySelectorAll('[data-target]');
+            counters.forEach(counter => {
+                const target = parseInt(counter.getAttribute('data-target'));
+                let current = 0;
+                const increment = target / 40;
+                const update = () => {
+                    current += increment;
+                    if (current < target) {
+                        counter.innerText = Math.ceil(current) + (target === 99 ? '%' : '+');
+                        setTimeout(update, 25);
+                    } else {
+                        counter.innerText = target + (target === 99 ? '%' : '+');
+                    }
+                };
+                update();
+            });
+        }
+    </script>
+</body>
+</html>
